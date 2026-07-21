@@ -1,7 +1,6 @@
 import cors from 'cors'
 import helmet from 'helmet'
 import { ReasonPhrases, StatusCodes } from 'http-status-codes'
-
 import express, { Application, Request, Response, Router } from 'express'
 
 import { CATEGORIES, CATEGORY_KEYS } from './constants'
